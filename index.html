@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>s2</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- AUDIO -->
+
+    <audio id="bgMusic" loop></audio>
+
+    <!-- CANVAS HEART -->
+
+    <canvas id="heartCanvas"></canvas>
+
+    <!-- GLITCH LAYER -->
+
+    <div id="glitchOverlay"></div>
+
+    <!-- PETALS CANVAS -->
+
+    <canvas id="petalsCanvas"></canvas>
+
+    <!-- INTRO SCENE -->
+
+    <section id="introScene" class="scene intro-scene">
+
+        <div class="intro-container">
+
+            <div class="intro-text" id="introText">olaaaa</div>
+
+            <div class="intro-subtext" id="introSubtext">nao e grabber</div>
+
+            <div class="loading-bar" id="loadingBar"></div>
+
+        </div>
+
+    </section>
+
+    <!-- ATO 1 -->
+
+    <section id="scene1" class="scene active">
+
+        <div class="terminal-panel">
+
+            <div class="terminal-header">
+                <div class="terminal-chip">♥</div>
+                <div>
+                    <div class="terminal-title">Terminal</div>
+                    <div class="terminal-subtitle">digite a senha para liberar, gatinha</div>
+                </div>
+            </div>
+
+            <div class="terminal-lines">
+                <div class="terminal-line">> ACESSO PENDENTE</div>
+                <div class="terminal-line">> USUÁRIO: aninha</div>
+                <div class="terminal-line">> SEGREDO: apenas você sabe</div>
+            </div>
+
+            <div class="terminal-input-group">
+                <label for="passwordInput">senha secreta</label>
+                <input id="passwordInput" type="password" placeholder="princesa" autocomplete="off">
+                <button id="unlockBtn" class="glitch-button">Desbloquear</button>
+            </div>
+
+            <div class="ascii-cat">
+                <pre>  ∧,,,∧
+(  ̳• · • ̳)
+/    づ♡</pre>
+            </div>
+
+            <div id="statusOutput" class="terminal-status">clique em desbloquear para acessar</div>
+
+        </div>
+
+    </section>
+
+    <!-- ATO 2 -->
+
+    <section id="scene2" class="scene">
+
+        <div class="content">
+
+            <h2>antes de você...</h2>
+
+            <div class="text-block">
+
+                <p>
+                    te falar que eu nunca tive muita vontade de conhecer alguém e me envolver de verdade.
+                </p>
+
+                <p>
+                    sempre fui mais reservado. via amigos começando relacionamentos,
+                    terminando relacionamentos, quebrando a cara e vinham chorar pra eu
+                </p>
+
+                <p>
+                    sempre fui mais o cara das amizades do que o cara que se envolve.
+                </p>
+
+                <p>
+                    ainda mais aqui no Discord.
+                </p>
+
+                <p>
+                    na verdade, eu estava fazendo de tudo pra não me envolver com ninguém.
+                </p>
+
+                <p class="highlight">
+                    só que eu conheci a aninha
+                </p>
+
+                <p>
+                    e vc foi ficando.
+                </p>
+
+                <p>
+                    foi entrando na minha rotina sem forçar espaço.
+                </p>
+
+                <p>
+                    foi mexendo aos pouquinhos comigo.
+                </p>
+
+                <p>
+                    e me fazendo perceber que talvez nem toda história precise carregar os mesmos medos do passado tlgd
+                </p>
+
+                <p>
+                    pra ser bem sincero, eu realmente achei que não tinha nada entre a gente.
+                </p>
+
+                <p>
+                    achei que era só mais uma amizade
+                </p>
+
+                <p>
+                    mas com o tempo eu comecei a perceber uma coisa.
+                </p>
+
+                <p class="highlight">
+                    a gente tinha um carinho especial um pelo outro.
+                </p>
+
+            </div>
+
+            <button class="nextBtn" data-next="scene3">
+                continuar
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ATO 3 -->
+
+    <section id="scene3" class="scene">
+
+        <div class="content">
+
+            <h2>então eu comecei a prestar atenção em você...</h2>
+
+            <div class="text-block">
+
+                <p>
+                    cara, eu comecei a gostar bastante de você.
+                </p>
+
+                <p>
+                    e não foi pouco não parsa
+                </p>
+
+                <p>
+                    tu é inteligente pra caralho.
+                </p>
+
+                <p>
+                    tem cabeça.
+                </p>
+
+                <p>
+                    é centrada.
+                </p>
+
+                <p>
+                    sabe o que quer.
+                </p>
+
+                <p>
+                    não deve satisfação pra ninguém.
+                </p>
+
+                <p>
+                    não deixa fazerem pouco caso de você
+                </p>
+
+                <p class="highlight">
+                    um mulherão da porra rs
+                </p>
+
+                <p>
+                    você xinga todo mundo e eu dou risada, tem q ser assim msm
+                </p>
+
+                <p>
+                    tem o sorriso mais meigo, fofo e lindo que eu já vi
+                </p>
+
+                <p>
+                    fiquei apaixonado quando vi, e de encantar qualquer um
+                </p>
+
+                <p>
+                    e você é um amorzinho com o Arthur
+                </p>
+
+                <div class="arthur-card">
+                    <img src="img/arthur.jpg" alt="Arthur">
+                    <span>Arthur</span>
+                </div>
+
+                <p>
+                    seu menino de ouro.
+                </p>
+
+                <p>
+                    (e eu ainda vou levar ele pra dar uns jet na balada)
+                </p>
+
+                <p>
+                    não é bajulação.
+                </p>
+
+                <p class="highlight">
+                    você é incrível.
+                </p>
+
+                <p class="highlight">
+                    você é maravilhosa.
+                </p>
+
+            </div>
+
+            <button class="nextBtn" data-next="scene4">
+                continuar
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ATO 4 -->
+
+    <section id="scene4" class="scene">
+
+        <div class="content">
+
+            <h2>naquelas eu tava bem pagando de sonso</h2>
+
+            <div class="text-block">
+
+                <p>
+                    lerdinho
+                </p>
+
+                <p>
+                    bobao
+                </p>
+
+                <p>
+                    pisando no freio tlgd
+                </p>
+
+                <p>
+                    mesmo gostando de você pra caralho.
+                </p>
+
+                <p>
+                    mesmo te achando linda pra porra.
+                </p>
+
+                <p>
+                    via coisas e ouvia coisas que me deixavam com certas dúvidas.
+                </p>
+
+                <p>
+                    sobre o que eu sentia.
+                </p>
+
+                <p>
+                    e sobre o que você sentia também.
+                </p>
+
+                <p>
+                    convenhamos ne parsa...
+                </p>
+
+                <p>
+                    e meio esquisito alguém que poderia querer você,
+                    te colocar em call com os ex kkkdfweffggwek
+                </p>
+
+                <p>
+                    mas eu percebi uma coisa.
+                </p>
+
+                <p class="highlight">
+                    e não ligo.
+                </p>
+
+                <p>
+                    não ligo pra ex.
+                </p>
+
+                <p>
+                    não ligo pra falassão.
+                </p>
+
+                <p>
+                    Discord é engraçado porque cada um tem sua própria verdade.
+                </p>
+
+                <p>
+                    pouco me importa
+                </p>
+
+                <p>
+                    oque importa é o que eu sinto.
+                </p>
+
+                <p>
+                    e eusinto que você se tornou alguém importante pra mim.
+                </p>
+
+                <p>
+                    sei que não sou grande coisa.
+                </p>
+
+                <p>
+                    pouca bosta até.
+                </p>
+
+                <p class="highlight">
+                    mas a gente daria um casalzão do carai.
+                </p>
+
+                <p>
+                    e pela primeira vez eu não estou medindo palavras.
+                </p>
+
+                <p>
+                    não estou escondendo elogios.
+                </p>
+
+                <p>
+                    não estou fingindo que não sinto.
+                </p>
+
+                <p class="highlight final-love">
+                    eu gosto de você tlgd
+                </p>
+
+            </div>
+
+            <button class="nextBtn" data-next="scene5">
+                continuar
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ATO 5 -->
+
+    <section id="scene5" class="scene">
+
+        <div class="proposal-box">
+
+            <div class="proposal-header">
+                <div class="proposal-chip">♥</div>
+                <div class="proposal-header-text">
+                    <div class="proposal-tag">Agora e a hora</div>
+                    <div class="proposal-subtitle">escolhe o bagulho com carinho</div>
+                </div>
+            </div>
+
+            <div class="proposal-content">
+                <h1>
+                    então...
+                </h1>
+
+                <h2>
+                    você quer ser minha namorada e o resto nos vê o que dá?
+                </h2>
+            </div>
+
+            <div class="choice-buttons">
+
+                <button id="migoBtn">
+                    migo
+                </button>
+
+                <button id="vidaBtn">
+                    vida
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- RESULTADO -->
+
+    <section id="resultScene" class="scene">
+
+        <div id="resultText"></div>
+
+    </section>
+
+    <script src="js/heart.js"></script>
+    <script src="js/petals.js"></script>
+    <script src="js/audio.js"></script>
+    <script src="js/scenes.js"></script>
+</body>
+
+</html>
